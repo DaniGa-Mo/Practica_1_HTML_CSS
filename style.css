@@ -1,0 +1,78 @@
+/* FUENTES */
+@font-face {
+    font-family: Hubot_Sans;
+    src: url(../Proyecto_HTML_1_Alura/font/Hubot_Sans/HubotSans-Italic-VariableFont_wdth\,wght.ttf?#iefix) format('embedded-opentype'), url(./font/Libertinus_Sans/LibertinusSans-Bold.ttf) format('truetype');
+
+    font-weight: normal; /* Grosor de la letra*/
+    font-style: normal; /*Como quiero que sea la letra*/
+}
+
+*{
+    margin: 0;
+}
+
+body{
+    font-family: 'Hubot_Sans', sans-serif;
+}
+
+.nav{
+   background-image: linear-gradient(to top, #09203f 0%, #537895 100%);
+   height: 70px;
+   display: flex; /*Complemento de css*/
+   justify-content: space-between;
+   align-items: center;
+   
+}
+.section_container{
+    background-image: linear-gradient(to top, #09203f 0%, #537895 100%);
+    display: flex;
+    justify-content: space-between;}
+
+.nav_links{
+    margin: 80px;
+}
+
+.nav_link{
+    text-decoration: none;
+    color: #fff;
+    margin: 20px;
+}
+
+.descripcion_container{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 80px;
+
+}
+
+.img_background{
+    border-radius: 100%;
+    padding: 1em 2em;
+}
+
+.hero__title{
+    margin-top: 1em;
+    font-size: 3rem;
+    font-weight: 400;
+    color: #fff;
+    text-align: center;
+}
+
+.hero_description{
+   line-height: 1.5;
+   font-weight: 300;
+   font-size: 2em;
+   margin: 1em 0 1.5em;
+   color: #fff;
+   text-align:center;
+}
+
+.menu_footer{
+    background-image: linear-gradient(to top, #09203f 0%, #537895 100%);
+    display: flex;
+    justify-content: center;
+    font-size: 1.5em;
+    color: #fff;
+    padding: 20px;
+}
